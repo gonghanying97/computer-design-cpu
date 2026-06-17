@@ -1,0 +1,34 @@
+# Vivado 临时文件
+.Xil/
+*.jou
+*.log
+*.str
+*.wdb
+*.pb
+*.cache/
+*.hw/
+*.ip_user_files/
+*.runs/
+*.sim/
+
+# ModelSim / Questa 临时文件
+work/
+*.wlf
+transcript
+
+# 仿真输出文件
+*.out
+*.vcd
+
+# Python 缓存
+__pycache__/
+*.pyc
+
+# 系统文件
+.DS_Store
+Thumbs.db
+
+# 压缩包
+*.zip
+*.rar
+*.7z
