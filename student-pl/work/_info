@@ -1,0 +1,255 @@
+m255
+K4
+z2
+13
+!s112 1.1
+!i10d 8192
+!i10e 25
+!i10f 100
+cModel Technology
+dD:/sccpu_sim/source-sc
+valu
+Z0 VDg1SIo80bB@j0V0VzS_@n1
+r1
+!s85 0
+31
+!i10b 1
+!s100 bc<Y?XB`h^i4CNR^mVR>h1
+I_X@U;?DiPM[ffTHDE9aXk1
+Z1 dD:/sccpu_sim/source-pl
+w1778155054
+8D:/sccpu_sim/source-pl/alu.v
+FD:/sccpu_sim/source-pl/alu.v
+L0 3
+Z2 OL;L;10.5;63
+!s108 1778157836.000000
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/alu.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/alu.v|
+!i113 0
+Z3 o-work work -L mtiAvm -L mtiRnm -L mtiOvm -L mtiUvm -L mtiUPF -L infact
+Z4 tCvgOpt 0
+vctrl
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 PV7:BN3@Nj4XnhnGdgVBI3
+IIHYbTjQbBkBUgedjSeRiH3
+R1
+w1778157747
+8D:/sccpu_sim/source-pl/ctrl.v
+FD:/sccpu_sim/source-pl/ctrl.v
+L0 3
+R2
+Z5 !s108 1778157837.000000
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/ctrl.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/ctrl.v|
+!i113 0
+R3
+R4
+vdm
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 fPO8gR:8a4;Q>JC@hlM5V1
+I`cA1TIe7[2`1h13ebORg62
+R1
+Z6 w1778150144
+8D:/sccpu_sim/source-pl/dm.v
+FD:/sccpu_sim/source-pl/dm.v
+L0 3
+R2
+R5
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/dm.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/dm.v|
+!i113 0
+R3
+R4
+vEXT
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 ?TKf1>>nm94`PB<@8=UDH2
+IPf:g19VFLY:T8iXXaMgO>3
+R1
+w1778157679
+8D:/sccpu_sim/source-pl/EXT.v
+FD:/sccpu_sim/source-pl/EXT.v
+L0 3
+R2
+R5
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/EXT.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/EXT.v|
+!i113 0
+R3
+R4
+n@e@x@t
+vim
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 :2znz]:oA79[eSSUa7hQX2
+I4eQ?cN:l5[E?ePm9hdn`G1
+R1
+R6
+8D:/sccpu_sim/source-pl/im.v
+FD:/sccpu_sim/source-pl/im.v
+L0 2
+R2
+R5
+!s107 D:/sccpu_sim/source-pl/im.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/im.v|
+!i113 0
+R3
+R4
+vNPC
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 ^4=RR=LliEXIHb@J;dQ8`2
+Ib_>eeV39QiFLmUXhkPEkZ1
+R1
+w1778157427
+8D:/sccpu_sim/source-pl/NPC.v
+FD:/sccpu_sim/source-pl/NPC.v
+L0 3
+R2
+R5
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/NPC.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/NPC.v|
+!i113 0
+R3
+R4
+n@n@p@c
+vPC
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 _:HilaiHl3ScgnOn62]W80
+Iz9_C^FlVed<QV7?N:XWIB1
+R1
+R6
+8D:/sccpu_sim/source-pl/PC.v
+FD:/sccpu_sim/source-pl/PC.v
+L0 1
+R2
+R5
+!s107 D:/sccpu_sim/source-pl/PC.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/PC.v|
+!i113 0
+R3
+R4
+n@p@c
+vpl_reg
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 `jZkPNO3nfZ@oiRfTk6iB3
+InRcTmMRW1IVgROc0mVF;63
+R1
+R6
+8D:/sccpu_sim/source-pl/pl_reg.v
+FD:/sccpu_sim/source-pl/pl_reg.v
+L0 1
+R2
+R5
+!s107 D:/sccpu_sim/source-pl/pl_reg.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/pl_reg.v|
+!i113 0
+R3
+R4
+vplcomp
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 iG[Yb_S``KWebL0fmfL[=1
+IcZzWgZCa8f`Y5Y2?zGLSI3
+R1
+R6
+8D:/sccpu_sim/source-pl/plcomp.v
+FD:/sccpu_sim/source-pl/plcomp.v
+L0 2
+R2
+R5
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/plcomp.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/plcomp.v|
+!i113 0
+R3
+R4
+vplcomp_tb
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 B0G6kCzF>nUg>l8[BcZnX2
+II_VMbiV[9KkT8iRZ@L=:e0
+R1
+R6
+8D:/sccpu_sim/source-pl/plcomp_tb.v
+FD:/sccpu_sim/source-pl/plcomp_tb.v
+L0 2
+R2
+R5
+!s107 D:/sccpu_sim/source-pl/plcomp_tb.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/plcomp_tb.v|
+!i113 0
+R3
+R4
+vPLCPU
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 FdH]V9W`UBdK=2lMSCB?B2
+IRG9_mY[YV1^K;JEeKIzn@0
+R1
+R6
+8D:/sccpu_sim/source-pl/PLCPU.v
+FD:/sccpu_sim/source-pl/PLCPU.v
+L0 2
+R2
+R5
+!s107 ctrl_encode_def.v|D:/sccpu_sim/source-pl/PLCPU.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/PLCPU.v|
+!i113 0
+R3
+R4
+n@p@l@c@p@u
+vRF
+R0
+r1
+!s85 0
+31
+!i10b 1
+!s100 <Kij_hRFz=^JSfBoozLTU0
+I;IG]bFO^Vlh54Ykj8_dj[2
+R1
+R6
+8D:/sccpu_sim/source-pl/RF.v
+FD:/sccpu_sim/source-pl/RF.v
+L0 1
+R2
+R5
+!s107 D:/sccpu_sim/source-pl/RF.v|
+!s90 -reportprogress|300|-work|work|-vopt|-stats=none|D:/sccpu_sim/source-pl/RF.v|
+!i113 0
+R3
+R4
+n@r@f
